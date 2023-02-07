@@ -1,1 +1,1 @@
-![SoundClound Clone DB Schema](https://user-images.githubusercontent.com/97706696/217381956-31cb2a72-4533-4769-92eb-c842327c0fe7.png)
+![SoundClound Clone DB Schema](https://user-images.githubusercontent.com/97706696/217389616-1e68550a-70e0-4611-827b-a45a12ae7b4f.png)

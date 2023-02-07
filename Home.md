@@ -11,3 +11,6 @@ Details on app features.
 
 ## [Redux Store Wiki](https://github.com/JAllen2022/SoundCloud-Group-Clone/wiki/Redux-Store-Shape)
 Pseudo code for the Redux store state
+
+## [User Stories](https://github.com/JAllen2022/SoundCloud-Group-Clone/wiki/User-Stories)
+User Stories

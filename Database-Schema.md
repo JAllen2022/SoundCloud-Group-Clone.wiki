@@ -1,1 +1,1 @@
-![Soundcloud Db Schema](<iframe width="560" height="315" src='https://dbdiagram.io/embed/63e2c7cc296d97641d7f3121'> </iframe>)Database Schema here
+![Soundcloud Db Schema](https://dbdiagram.io/embed/63e2c7cc296d97641d7f3121)![Soundcloud Db Schema]

@@ -446,10 +446,10 @@ Updates and returns an existing track.
 
 ### Delete a Track
 
-Deletes an existing group.
+Deletes an existing track.
 
 * Require Authentication: true
-* Require proper authorization: Group must belong to the current user
+* Require proper authorization: Track must belong to the current user
 * Request
   * Method: DELETE
   * URL: /api/tracks/:trackId

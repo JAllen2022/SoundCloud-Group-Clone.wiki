@@ -2,7 +2,7 @@
 
 * Users can login/logout of their account.
 * New users can sign up for a new account.
-* Demo user button allows users to interact with the site without needing to login/signup.
+* Demo user button allows users to interact with the site without needing to signup.
 * Logged out users are redirected back to the homepage.
 
 # Song Feature

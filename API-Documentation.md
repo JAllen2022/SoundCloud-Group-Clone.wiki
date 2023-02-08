@@ -1,5 +1,7 @@
 Documentation Here
 
+## Users 
+
 ### Sign Up a User
 
 Creates a new user, logs them in as the current user, and returns the current

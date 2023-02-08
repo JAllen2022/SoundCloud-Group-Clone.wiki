@@ -264,11 +264,11 @@ Returns the details of a track specified by its id.
 
     ```json
     {
-       "id": 1,
-       "user_id": 1,
-       "title": "Nobody's Perfect",
-       "artist": "J. Cole",
-       "description": {
+      "id": 1,
+      "user_id": 1,
+      "title": "Nobody's Perfect",
+      "artist": "J. Cole",
+      "description": {
          "released_by": "Roc Nation LLC",
          "released_date": "27 September 2011"
       },
